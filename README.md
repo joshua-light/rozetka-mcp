@@ -57,11 +57,7 @@ uv sync
 uv run rozetka-mcp
 ```
 
-The server speaks MCP over stdio. By default it asks Rozetka for Ukrainian (`lang=ua`, `country=UA`); override with environment variables:
-
-```sh
-ROZETKA_LANG=ru ROZETKA_COUNTRY=UA uv run rozetka-mcp
-```
+The server speaks MCP over stdio and asks Rozetka for Ukrainian content (`lang=ua`, `country=UA`).
 
 ## Wire it into Claude Code
 
