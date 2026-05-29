@@ -1,0 +1,21 @@
+[project]
+name = "rozetka-mcp"
+version = "0.1.0"
+description = "MCP server wrapping the Rozetka.com.ua public read-only API"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+    "curl-cffi>=0.7.0",
+]
+
+[project.scripts]
+rozetka-mcp = "rozetka_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rozetka_mcp"]
